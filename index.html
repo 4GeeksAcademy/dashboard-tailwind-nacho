@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel del Estudio de Sarah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-brand-sidebar: #121827;
+        --color-accent-purple: #6c5ce7;
+        --color-brand-instagram: #e1306c;
+        --color-brand-tiktok: #010101;
+        --color-brand-youtube: #ff0000;
+      }
+    </style>
+  </head>
+  <body class="bg-zinc-100 text-zinc-900 [font-family:Inter,ui-sans-serif,system-ui,sans-serif]">
+    <div class="h-screen overflow-hidden md:flex">
+      <aside class="flex w-full flex-col bg-brand-sidebar px-6 py-7 text-white md:w-64 md:shrink-0">
+        <div class="mb-10">
+          <p class="text-xs uppercase tracking-[0.24em] text-zinc-400">Panel de Creadora</p>
+          <h1 class="mt-2 text-2xl font-bold">Estudio de Sarah</h1>
+        </div>
+
+        <nav aria-label="Sidebar" class="space-y-2">
+          <a
+            href="#"
+            class="block rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"
+            >Panel</a
+          >
+          <a
+            href="#"
+            class="block rounded-xl px-4 py-3 text-sm font-medium text-zinc-300 transition hover:bg-white/10 hover:text-white"
+            >Colaboraciones</a
+          >
+          <a
+            href="#"
+            class="block rounded-xl px-4 py-3 text-sm font-medium text-zinc-300 transition hover:bg-white/10 hover:text-white"
+            >Mi Contenido</a
+          >
+          <a
+            href="#"
+            class="block rounded-xl px-4 py-3 text-sm font-medium text-zinc-300 transition hover:bg-white/10 hover:text-white"
+            >Finanzas</a
+          >
+        </nav>
+
+        <div class="mt-8 rounded-2xl bg-white/5 p-4">
+          <p class="text-xs uppercase tracking-wider text-zinc-400">Estadísticas Rápidas</p>
+          <p class="mt-2 text-sm text-zinc-200">3 campañas activas</p>
+          <p class="text-sm text-zinc-200">12 colaboraciones este mes</p>
+        </div>
+
+        <div class="mt-auto flex items-center gap-3 rounded-2xl bg-white/10 p-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-accent-purple font-semibold">S</div>
+          <div>
+            <p class="text-sm font-semibold">Sarah M.</p>
+            <p class="text-xs text-zinc-300">Influencer de estilo de vida</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="h-screen flex-1 overflow-y-auto bg-zinc-50 p-5 md:p-8">
+        <section class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight md:text-3xl">Mi Panel de Marca</h2>
+            <p class="mt-1 text-sm text-zinc-500">Resumen de rendimiento de colaboraciones activas con creadoras</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              class="rounded-xl border border-zinc-300 bg-white px-4 py-2 text-sm font-semibold text-zinc-700 shadow-sm transition hover:bg-zinc-100"
+            >
+              Descargar Informe
+            </button>
+            <button
+              type="button"
+              class="rounded-xl bg-accent-purple px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
+            >
+              Nueva Campaña
+            </button>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <article class="rounded-2xl bg-white p-5 shadow-sm">
+            <p class="text-sm font-medium text-zinc-500">Ingresos Totales</p>
+            <p class="mt-3 text-2xl font-bold">42,500.00 €</p>
+            <p class="mt-2 text-xs text-emerald-600">+8.3% vs mes anterior</p>
+          </article>
+          <article class="rounded-2xl bg-white p-5 shadow-sm">
+            <p class="text-sm font-medium text-zinc-500">Mis Ganancias (Comisión del 15%)</p>
+            <p class="mt-3 text-2xl font-bold">6,375.00 €</p>
+            <p class="mt-2 text-xs text-zinc-500">Pago automático de comisiones</p>
+          </article>
+          <article class="rounded-2xl bg-white p-5 shadow-sm">
+            <p class="text-sm font-medium text-zinc-500">Impacto en la Audiencia</p>
+            <p class="mt-3 text-2xl font-bold">4.82%</p>
+            <p class="mt-2 text-xs text-rose-600">Tendencia -0.42%</p>
+          </article>
+          <article class="rounded-2xl bg-white p-5 shadow-sm">
+            <p class="text-sm font-medium text-zinc-500">Interacción Promedio</p>
+            <p class="mt-3 text-2xl font-bold">7.2%</p>
+            <p class="mt-2 text-xs text-emerald-600">Tendencia +0.9%</p>
+          </article>
+        </section>
+
+        <section class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <article class="rounded-2xl bg-white p-6 shadow-sm">
+            <div class="mb-6 flex items-center justify-between">
+              <h3 class="text-lg font-semibold">Alcance de Mi Contenido</h3>
+              <span class="text-xs font-medium text-zinc-500">Distribución por canal</span>
+            </div>
+
+            <div class="space-y-5">
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="font-medium">Instagram</span>
+                  <span class="font-semibold">52%</span>
+                </div>
+                <div class="h-3 rounded-full bg-zinc-100">
+                  <div class="h-3 w-[52%] rounded-full bg-brand-instagram"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="font-medium">TikTok</span>
+                  <span class="font-semibold">34%</span>
+                </div>
+                <div class="h-3 rounded-full bg-zinc-100">
+                  <div class="h-3 w-[34%] rounded-full bg-brand-tiktok"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="font-medium">YouTube</span>
+                  <span class="font-semibold">14%</span>
+                </div>
+                <div class="h-3 rounded-full bg-zinc-100">
+                  <div class="h-3 w-[14%] rounded-full bg-brand-youtube"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 shadow-sm">
+            <div class="mb-5 flex items-center justify-between">
+              <h3 class="text-lg font-semibold">Productos Afiliados Destacados</h3>
+              <span class="rounded-full bg-zinc-100 px-3 py-1 text-xs font-medium text-zinc-600">Esta semana</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <thead class="text-zinc-500">
+                  <tr>
+                    <th class="pb-3 font-medium">Producto</th>
+                    <th class="pb-3 font-medium">Precio</th>
+                    <th class="pb-3 font-medium">Ingresos</th>
+                    <th class="pb-3 font-medium">Conversión</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-zinc-100">
+                  <tr>
+                    <td class="py-3 font-medium">Producto A</td>
+                    <td class="py-3">50 €</td>
+                    <td class="py-3">2,450 €</td>
+                    <td class="py-3 text-emerald-600">4.9%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 font-medium">Producto B</td>
+                    <td class="py-3">120 €</td>
+                    <td class="py-3">3,960 €</td>
+                    <td class="py-3 text-emerald-600">5.7%</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 font-medium">Producto C</td>
+                    <td class="py-3">80 €</td>
+                    <td class="py-3">3,200 €</td>
+                    <td class="py-3 text-amber-600">3.8%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section class="mt-8 rounded-2xl bg-white p-6 shadow-sm">
+          <div class="mb-5 flex items-center justify-between">
+            <h3 class="text-lg font-semibold">Colaboraciones Recientes de Marca</h3>
+            <span class="text-xs text-zinc-500">Actualizado hace 5 min</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="min-w-full text-left text-sm">
+              <thead>
+                <tr class="text-zinc-500">
+                  <th class="pb-3 font-medium">Marca</th>
+                  <th class="pb-3 font-medium">Estado</th>
+                  <th class="pb-3 font-medium">Seguidores</th>
+                  <th class="pb-3 font-medium">Ingresos Totales</th>
+                  <th class="pb-3 font-medium">Mi Pago (15%)</th>
+                  <th class="pb-3 font-medium">ROI</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-100">
+                <tr>
+                  <td class="py-4">
+                    <div class="flex items-center gap-3">
+                      <div class="h-9 w-9 rounded-xl bg-pink-100"></div>
+                      <span class="font-medium">GlowUp Beauty</span>
+                    </div>
+                  </td>
+                  <td class="py-4">
+                    <span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700">Activa</span>
+                  </td>
+                  <td class="py-4">1.2M</td>
+                  <td class="py-4">12,000 €</td>
+                  <td class="py-4 font-semibold">1,800 €</td>
+                  <td class="py-4 text-emerald-600">3.8x</td>
+                </tr>
+                <tr>
+                  <td class="py-4">
+                    <div class="flex items-center gap-3">
+                      <div class="h-9 w-9 rounded-xl bg-sky-100"></div>
+                      <span class="font-medium">Nova Skin</span>
+                    </div>
+                  </td>
+                  <td class="py-4">
+                    <span class="rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-700">Pendiente</span>
+                  </td>
+                  <td class="py-4">860K</td>
+                  <td class="py-4">8,500 €</td>
+                  <td class="py-4 font-semibold">1,275 €</td>
+                  <td class="py-4 text-emerald-600">2.9x</td>
+                </tr>
+                <tr>
+                  <td class="py-4">
+                    <div class="flex items-center gap-3">
+                      <div class="h-9 w-9 rounded-xl bg-violet-100"></div>
+                      <span class="font-medium">FitFuel Lab</span>
+                    </div>
+                  </td>
+                  <td class="py-4">
+                    <span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700">Activa</span>
+                  </td>
+                  <td class="py-4">640K</td>
+                  <td class="py-4">10,000 €</td>
+                  <td class="py-4 font-semibold">1,500 €</td>
+                  <td class="py-4 text-emerald-600">4.1x</td>
+                </tr>
+                <tr>
+                  <td class="py-4">
+                    <div class="flex items-center gap-3">
+                      <div class="h-9 w-9 rounded-xl bg-zinc-200"></div>
+                      <span class="font-medium">Urban Wear Co.</span>
+                    </div>
+                  </td>
+                  <td class="py-4">
+                    <span class="rounded-full bg-zinc-200 px-2.5 py-1 text-xs font-semibold text-zinc-700">Cerrada</span>
+                  </td>
+                  <td class="py-4">430K</td>
+                  <td class="py-4">6,000 €</td>
+                  <td class="py-4 font-semibold">900 €</td>
+                  <td class="py-4 text-rose-600">1.4x</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
